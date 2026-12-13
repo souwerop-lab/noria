@@ -1,0 +1,33 @@
+# Noria
+
+> Demo project: Noria, a fictional multi-currency account. Local USD, EUR and GBP details, invoices, payouts over local rails and a fee calculator.
+
+## About
+
+Fictional multi-currency account for freelancers and small teams, built as a portfolio demo. Not a financial service.
+
+## Services and prices
+
+- Starter plan: Local USD, EUR and GBP details, conversion at mid-market plus 0.60%. — 0 USD
+- Studio plan: Recurring invoices, 3 members and 5 virtual cards, conversion at mid-market plus 0.45%. — 12 USD
+- Business plan: Batch payouts up to 200 rows, 15 members and 25 cards, conversion at mid-market plus 0.30%. — 39 USD
+
+## Contact
+
+- Email: hello@noria.example
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/noria/): Noria: a multi-currency account for freelancers and small teams
+- [About and contact | Noria](https://souwerop-lab.github.io/noria/about.html)
+- [Multi-currency accounts | Noria](https://souwerop-lab.github.io/noria/accounts.html)
+- [FAQ | Noria](https://souwerop-lab.github.io/noria/faq.html)
+- [Invoices and payment links | Noria](https://souwerop-lab.github.io/noria/get-paid.html)
+- [Pay suppliers | Noria](https://souwerop-lab.github.io/noria/pay-out.html)
+- [Pricing and fee calculator | Noria](https://souwerop-lab.github.io/noria/pricing.html)
+- [Privacy policy | Noria](https://souwerop-lab.github.io/noria/privacy.html)
+- [Product | Noria](https://souwerop-lab.github.io/noria/product.html)
+- [Security | Noria](https://souwerop-lab.github.io/noria/security.html)
+- [Join the waitlist | Noria](https://souwerop-lab.github.io/noria/signup.html)
+- [Team cards and approvals | Noria](https://souwerop-lab.github.io/noria/teams.html)
+- [Terms of service | Noria](https://souwerop-lab.github.io/noria/terms.html)

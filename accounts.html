@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multi-currency accounts | Noria</title>
+<link rel="canonical" href="https://souwerop-lab.github.io/noria/accounts.html">
+<!--seo-->
+<meta name="description" content="Local USD, EUR and GBP account details, one balance per currency, and conversion at the mid-market rate plus one posted fee.">
+<!--/seo-->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+<script>document.documentElement.style.setProperty("--vh",(innerHeight/100)+"px")</script>
+<link rel="stylesheet" href="assets/site.css?v=mxm0tvb6">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr"><div class="hdr__in">
+  <a class="logo" href="index.html" aria-label="Noria, home"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><circle cx="14" cy="14" r="11.5" stroke="currentColor" stroke-width="3"/><circle cx="21.5" cy="21.5" r="8" fill="currentColor" stroke="#F5F5F5" stroke-width="2.5"/></svg><span>Noria</span></a>
+  <nav class="nav" aria-label="Main"><a href="product.html">Product</a><a href="pricing.html">Pricing</a><a href="security.html">Security</a><a href="faq.html">FAQ</a><a href="about.html">About</a></nav>
+  <a class="btn btn--sm hdr__cta" href="signup.html">Join the waitlist</a>
+  <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu"><div class="sheet__bg" data-close></div><div class="sheet__panel">
+  <div class="sheet__top"><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><circle cx="14" cy="14" r="11.5" stroke="currentColor" stroke-width="3"/><circle cx="21.5" cy="21.5" r="8" fill="currentColor" stroke="#F5F5F5" stroke-width="2.5"/></svg><span>Noria</span></a><button class="burger" type="button" aria-label="Close menu" data-close><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <a class="sheet__l" href="product.html">Product</a><a class="sheet__l" href="pricing.html">Pricing</a><a class="sheet__l" href="security.html">Security</a><a class="sheet__l" href="faq.html">FAQ</a><a class="sheet__l" href="about.html">About</a>
+  <a class="sheet__l" href="get-paid.html">Invoices</a><a class="sheet__l" href="pay-out.html">Payouts</a>
+  <a class="btn " href="signup.html">Join the waitlist<span class="btn__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+</div></div>
+<main id="main" class="page"><div class="wrap">
+<section class="phead">
+  <p class="crumbs"><a href="index.html">Home</a> / <a href="product.html">Product</a> / Accounts</p>
+  <div class="split">
+    <div>
+      <h1 class="h1">Get paid like a local, in three currencies.</h1>
+      <p class="lead" style="margin-bottom:28px">Each currency has its own account details. A client in Berlin pays in euros, a client in Austin pays in dollars, and neither of them sees a conversion.</p>
+      <a class="btn " href="signup.html">Join the waitlist<span class="btn__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+    </div>
+    <div class="mock" data-accounts>
+      <div class="mock__bar"><i></i><i></i><i></i><span>Accounts · example data</span></div>
+      <div class="bal" role="tablist" aria-label="Currency accounts">
+        <button class="bal__row" role="tab" type="button" aria-selected="true" data-c="USD"><span class="coin">USD</span><span><span class="bal__n">US dollar</span><br><span class="bal__s">ACH and wire</span></span><span class="bal__n">$12,480.20</span></button>
+        <button class="bal__row" role="tab" type="button" aria-selected="false" data-c="EUR"><span class="coin coin--e">EUR</span><span><span class="bal__n">Euro</span><br><span class="bal__s">SEPA</span></span><span class="bal__n">€8,915.00</span></button>
+        <button class="bal__row" role="tab" type="button" aria-selected="false" data-c="GBP"><span class="coin coin--g">GBP</span><span><span class="bal__n">British pound</span><br><span class="bal__s">Faster Payments</span></span><span class="bal__n">£3,240.75</span></button>
+      </div>
+      <dl class="det" data-det aria-live="polite"></dl>
+      <p class="note">Details are made up. Real details would appear after identity checks.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="grid3">
+    <div class="tile"><h3>Local details</h3><p>A US routing and account number, a European IBAN and a UK sort code and account number, all under your name.</p></div>
+    <div class="tile"><h3>Convert when you choose</h3><p>Money stays in the currency it arrived in. Convert part of it at the mid-market rate plus your plan's fee, with the result shown first.</p></div>
+    <div class="tile"><h3>One list, three balances</h3><p>The activity list shows every payment with its currency, rail, fee and status. Export it as CSV for your accountant.</p></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="split">
+    <div><h2 class="h2" style="margin-bottom:24px">What is included</h2>
+    <ul class="list">
+      <li><span><strong>USD, EUR and GBP details</strong> on every plan, with no extra monthly charge per currency.</span></li>
+      <li><span><strong>No fee for receiving</strong> on local rails. Wire payments show their fee before they arrive.</span></li>
+      <li><span><strong>Conversion at a posted rate.</strong> Mid-market plus 0.60%, 0.45% or 0.30% depending on plan.</span></li>
+      <li><span><strong>Statements and CSV exports</strong> by month and by currency.</span></li>
+    </ul></div>
+    <div class="imgcard"><img src="assets/img/card-currency.webp" width="1344" height="756" alt="Silver ribbon carrying glass discs" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="sec"><div class="band">
+  <div><h2>Next: send an invoice.</h2><p>Invoices go out in your client's currency and land in the matching balance.</p></div>
+  <a class="btn btn--light" href="get-paid.html">Invoices and payment links<span class="btn__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+</div></section>
+</div>
+</main>
+
+<footer class="ftr"><div class="wrap">
+  <div class="ftr__g">
+    <div><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><circle cx="14" cy="14" r="11.5" stroke="currentColor" stroke-width="3"/><circle cx="21.5" cy="21.5" r="8" fill="currentColor" stroke="#F5F5F5" stroke-width="2.5"/></svg><span>Noria</span></a><p class="ftr__b">A multi-currency account for people who invoice abroad. Fictional company, built as a design and front-end demo.</p></div>
+    <div><h4>Product</h4><ul><li><a href="product.html">Overview</a></li><li><a href="accounts.html">Accounts</a></li><li><a href="get-paid.html">Invoices</a></li><li><a href="pay-out.html">Payouts</a></li><li><a href="teams.html">Team cards</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="pricing.html">Pricing</a></li><li><a href="security.html">Security</a></li><li><a href="faq.html">FAQ</a></li><li><a href="about.html">About and contact</a></li></ul></div>
+    <div><h4>Get started</h4><ul><li><a href="signup.html">Join the waitlist</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
+  </div>
+  <div class="ftr__demo"><p>Contact: hello@noria.example (example address)</p><p><strong>Demo project. The company is fictional. Not a financial service.</strong></p><p>Rates, fees and reviews on this site are examples. Nothing here is an offer, and no money can be moved.</p></div>
+</div></footer>
+<script src="assets/data.js?v=mxm0tvb6"></script>
+<script src="assets/site.js?v=mxm0tvb6" defer></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noria: a multi-currency account for freelancers and small teams</title>
+<!--seo-->
+<meta name="description" content="Demo project: Noria, a fictional multi-currency account. Local USD, EUR and GBP details, invoices, payouts over local rails and a fee calculator.">
+<link rel="canonical" href="https://souwerop-lab.github.io/noria/">
+<meta property="og:url" content="https://souwerop-lab.github.io/noria/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Noria">
+<meta property="og:title" content="Noria: a multi-currency account for freelancers and small teams">
+<meta property="og:description" content="Demo project: Noria, a fictional multi-currency account. Local USD, EUR and GBP details, invoices, payouts over local rails and a fee calculator.">
+<meta property="og:image" content="https://souwerop-lab.github.io/noria/assets/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F5F5F5">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FinancialService","@id":"https://souwerop-lab.github.io/noria/#org","name":"Noria","legalName":"Noria (fictional company, demo project)","url":"https://souwerop-lab.github.io/noria/index.html","logo":"https://souwerop-lab.github.io/noria/favicon.svg","description":"Fictional multi-currency account for freelancers and small teams, built as a portfolio demo. Not a financial service.","image":"https://souwerop-lab.github.io/noria/assets/og.jpg","email":"hello@noria.example","foundingDate":"2026","hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Starter plan","description":"Local USD, EUR and GBP details, conversion at mid-market plus 0.60%."},"price":0,"priceCurrency":"USD"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Studio plan","description":"Recurring invoices, 3 members and 5 virtual cards, conversion at mid-market plus 0.45%."},"price":12,"priceCurrency":"USD"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Business plan","description":"Batch payouts up to 200 rows, 15 members and 25 cards, conversion at mid-market plus 0.30%."},"price":39,"priceCurrency":"USD"}]}}]}</script>
+<!--/seo-->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/hero.webp" as="image" fetchpriority="high" imagesrcset="assets/img/hero-m.webp 900w, assets/img/hero.webp 1800w" imagesizes="100vw">
+<script>document.documentElement.style.setProperty("--vh",(innerHeight/100)+"px")</script>
+<link rel="stylesheet" href="assets/site.css?v=mxm0tvb6">
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr"><div class="hdr__in">
+  <a class="logo" href="index.html" aria-label="Noria, home"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><circle cx="14" cy="14" r="11.5" stroke="currentColor" stroke-width="3"/><circle cx="21.5" cy="21.5" r="8" fill="currentColor" stroke="#F5F5F5" stroke-width="2.5"/></svg><span>Noria</span></a>
+  <nav class="nav" aria-label="Main"><a href="product.html">Product</a><a href="pricing.html">Pricing</a><a href="security.html">Security</a><a href="faq.html">FAQ</a><a href="about.html">About</a></nav>
+  <a class="btn btn--sm hdr__cta" href="signup.html">Join the waitlist</a>
+  <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu"><div class="sheet__bg" data-close></div><div class="sheet__panel">
+  <div class="sheet__top"><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><circle cx="14" cy="14" r="11.5" stroke="currentColor" stroke-width="3"/><circle cx="21.5" cy="21.5" r="8" fill="currentColor" stroke="#F5F5F5" stroke-width="2.5"/></svg><span>Noria</span></a><button class="burger" type="button" aria-label="Close menu" data-close><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <a class="sheet__l" href="product.html">Product</a><a class="sheet__l" href="pricing.html">Pricing</a><a class="sheet__l" href="security.html">Security</a><a class="sheet__l" href="faq.html">FAQ</a><a class="sheet__l" href="about.html">About</a>
+  <a class="sheet__l" href="get-paid.html">Invoices</a><a class="sheet__l" href="pay-out.html">Payouts</a>
+  <a class="btn " href="signup.html">Join the waitlist<span class="btn__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+</div></div>
+<div class="top"><main id="main" style="display:contents"><section class="hero"><div class="hero__card">
+  <picture>
+    <source media="(max-width:767px)" srcset="assets/img/hero-m.webp">
+    <img class="hero__img" src="assets/img/hero.webp" width="1800" height="1013" alt="Frosted glass discs riding a silver ribbon" fetchpriority="high">
+  </picture>
+  <div class="hero__veil"></div>
+  <div class="hero__body">
+    <h1 data-h>Paid abroad,<br>fee shown first.</h1>
+    <p class="lead" data-h>Local USD, EUR and GBP account details for freelancers and small teams. Convert at the mid-market rate plus one posted fee, and see the cost before you send.</p>
+    <div data-h><a class="btn " href="signup.html">Join the waitlist<span class="btn__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a></div>
+    <p class="hero__note" data-h>Demo project. Rates and fees are examples.</p>
+    <div class="hero__mq"><div class="mq "><div class="mq__t"><div style="display:flex"><span class="mq__i"><b>USD</b>US dollar</span><span class="mq__i"><b>EUR</b>Euro</span><span class="mq__i"><b>GBP</b>British pound</span><span class="mq__i"><b>CAD</b>Canadian dollar</span><span class="mq__i"><b>AUD</b>Australian dollar</span><span class="mq__i"><b>SGD</b>Singapore dollar</span><span class="mq__i"><b>CHF</b>Swiss franc</span></div><div style="display:flex" aria-hidden="true"><span class="mq__i"><b>USD</b>US dollar</span><span class="mq__i"><b>EUR</b>Euro</span><span class="mq__i"><b>GBP</b>British pound</span><span class="mq__i"><b>CAD</b>Canadian dollar</span><span class="mq__i"><b>AUD</b>Australian dollar</span><span class="mq__i"><b>SGD</b>Singapore dollar</span><span class="mq__i"><b>CHF</b>Swiss franc</span></div></div></div></div>
+  </div>
+</div></section>
+</main></div><main>
+<section class="sec"><div class="wrap">
+  <div class="meet">
+    <div><h2 class="h2">Meet Noria.</h2><a class="btn " href="product.html">See the product<span class="btn__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a></div>
+    <p class="lead">Noria is a multi-currency account for people who invoice abroad. Get local details, receive payments like a local, and pay suppliers over local rails.</p>
+  </div>
+  <div class="cards4">
+    <article class="c c--img c--wide" style="background-image:url(assets/img/card-currency.webp)">
+      <h3>Paid in the currency you invoiced</h3>
+      <p>Share USD, EUR or GBP details with a client. The money lands in that currency, with no conversion you did not ask for.</p>
+    </article>
+    <article class="c c--dark"><h3>Rates you can read</h3><div><div class="c__big">0.30–⁠0.60%</div><div class="c__cap">over mid-market, by plan</div></div><p>Mid-market rate plus one posted fee. The calculator shows what the receiver gets before you send.</p></article>
+    <article class="c c--dark"><h3>Local rails first</h3><div><div class="c__big">$0</div><div class="c__cap">to receive on a local rail</div></div><p>ACH, SEPA and Faster Payments for local payouts. SWIFT only when nothing local exists.</p></article>
+  </div>
+</div></section>
+
+<section class="sec--tight"><div class="wrap"><div class="backed">
+  <p>Pays out over local rails.<br>Example coverage for the demo.</p>
+  <div class="mq mq--slow"><div class="mq__t"><div style="display:flex"><span class="mq__i"><b>ACH</b>United States</span><span class="mq__i"><b>SEPA</b>Euro area</span><span class="mq__i"><b>Faster Payments</b>United Kingdom</span><span class="mq__i"><b>Interac</b>Canada</span><span class="mq__i"><b>BECS</b>Australia</span><span class="mq__i"><b>FAST</b>Singapore</span><span class="mq__i"><b>SIC</b>Switzerland</span><span class="mq__i"><b>SWIFT</b>Everywhere else</span></div><div style="display:flex" aria-hidden="true"><span class="mq__i"><b>ACH</b>United States</span><span class="mq__i"><b>SEPA</b>Euro area</span><span class="mq__i"><b>Faster Payments</b>United Kingdom</span><span class="mq__i"><b>Interac</b>Canada</span><span class="mq__i"><b>BECS</b>Australia</span><span class="mq__i"><b>FAST</b>Singapore</span><span class="mq__i"><b>SIC</b>Switzerland</span><span class="mq__i"><b>SWIFT</b>Everywhere else</span></div></div></div>
+</div></div></section>
+
+<section class="sec"><div class="wrap"><div class="modes">
+  <div class="modes__l">
+    <p class="eyebrow">Noria in practice</p>
+    <h2 class="h2">Use modes</h2>
+    <p>One account, set up three ways. Pick the one closest to how you get paid.</p>
+    <div class="tabs" role="tablist" aria-label="Use modes">
+      <button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="true" type="button">Freelancers</button>
+      <button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1" type="button">Small teams</button>
+      <button class="tab" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1" type="button">Suppliers</button>
+    </div>
+    <ul class="facts" data-facts="p1"><li>Currencies<b>USD, EUR, GBP</b></li><li>Receiving on local rails<b>$0</b></li><li>Convert at<b>mid-market + 0.60%</b></li></ul>
+    <ul class="facts" data-facts="p2" hidden><li>Members on Studio<b>3</b></li><li>Virtual cards on Studio<b>5</b></li><li>Above the limit<b>Approval queue</b></li></ul>
+    <ul class="facts" data-facts="p3" hidden><li>Local rail payout<b>from $0.25</b></li><li>SWIFT payout<b>from $3</b></li><li>Batch upload<b>up to 200 rows</b></li></ul>
+  </div>
+  <div class="modecard">
+    <img class="modecard__img is-on" src="assets/img/mode-freelance.webp" width="1100" height="1100" alt="" loading="lazy" data-for="p1">
+    <img class="modecard__img" src="assets/img/mode-team.webp" width="1100" height="1100" alt="" loading="lazy" data-for="p2">
+    <img class="modecard__img" src="assets/img/mode-suppliers.webp" width="1100" height="1100" alt="" loading="lazy" data-for="p3">
+    <div class="modecard__veil"></div>
+    <div class="modecard__body">
+      <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1"><h3>Freelancers</h3><p>Open USD, EUR and GBP details in one sign-up. Send invoices in the client's currency and keep the balance in it until you choose to convert.</p><a class="link-circle" href="get-paid.html"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>See invoices</a></div>
+      <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden><h3>Small teams</h3><p>Give each person a virtual card with a monthly limit. Anything above the limit goes to an approval queue instead of a chat thread.</p><a class="link-circle" href="teams.html"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>See team cards</a></div>
+      <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden><h3>Suppliers</h3><p>Pay contractors over local rails. You see the rail, the fee and the arrival time before you confirm the payment.</p><a class="link-circle" href="pay-out.html"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>See payouts</a></div>
+    </div>
+  </div>
+</div></div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="meet" style="margin-bottom:32px"><div><p class="eyebrow">Fee calculator</p><h2 class="h2">What does a transfer cost?</h2></div><p class="lead">Enter an amount and two currencies. Noria shows what the receiver gets, next to a typical bank wire.</p></div>
+  <div class="calc" data-calc data-plan="starter">
+    <form class="calc__form" novalidate>
+      <div class="fld amount"><label for="c-amt">Client sends</label><input id="c-amt" name="amt" inputmode="decimal" autocomplete="off" required value="4,800" aria-describedby="c-amt-e"><span class="err" id="c-amt-e" role="alert"></span></div>
+      <div class="row2">
+        <div class="fld"><label for="c-from">Sent in</label><select id="c-from" name="from"><option value="USD">USD</option><option value="EUR" selected>EUR</option><option value="GBP">GBP</option><option value="CAD">CAD</option><option value="AUD">AUD</option><option value="SGD">SGD</option><option value="CHF">CHF</option></select></div>
+        <div class="fld"><label for="c-to">You receive</label><select id="c-to" name="to"><option value="USD" selected>USD</option><option value="EUR">EUR</option><option value="GBP">GBP</option><option value="CAD">CAD</option><option value="AUD">AUD</option><option value="SGD">SGD</option><option value="CHF">CHF</option></select></div>
+      </div>
+      <p class="note">Example mid-market rates, fixed for this demo. Noria fee shown for the Starter plan (0.60%); other plans are lower, see <a href="pricing.html">pricing</a>. Noria holds USD, EUR and GBP; other currencies are for conversion and payouts.</p>
+    </form>
+    <div class="calc__out" aria-live="polite">
+      <div><div class="calc__lbl">Receiver gets with Noria</div><div class="calc__big" data-o="noria">–</div></div>
+      <dl class="calc__rows">
+        <div><dt>Mid-market value</dt><dd data-o="mid">–</dd></div>
+        <div><dt>Noria fee (0.60%)</dt><dd data-o="nfee">–</dd></div>
+        <div><dt>Typical bank: markup 3.0% + wire fee</dt><dd data-o="bank">–</dd></div>
+      </dl>
+      <div class="save" data-o="save">–</div>
+      <p class="note">Example figures. A bank's real charges vary and may be higher or lower.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec--tight"><div class="wrap"><div class="grid3">
+  <a class="tile tile--nav" href="security.html"><h3>Where the money is held</h3><p>What a real service would state about safeguarding, sign-in and data. This demo holds nothing.</p><span class="more">Read security →</span></a>
+  <a class="tile tile--nav" href="pricing.html"><h3>What it costs</h3><p>Three example plans, every fee in one table, and a slider that finds the cheapest plan.</p><span class="more">See pricing →</span></a>
+  <a class="tile tile--nav" href="faq.html"><h3>Common questions</h3><p>Fees, payouts, limits and what the waitlist does. Short answers.</p><span class="more">Open the FAQ →</span></a>
+</div></div></section>
+
+<section class="sec"><div class="wrap"><div class="band">
+  <div><h2>Join the waitlist for Noria's launch.</h2><p>Join the waitlist in three short steps. No payment details, nothing is sent: this is a demo.</p></div>
+  <div style="display:grid;gap:12px;justify-items:start"><a class="btn btn--light" href="signup.html">Join the waitlist<span class="btn__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a><a href="pricing.html#calculator" style="color:#fff;min-height:44px;display:inline-flex;align-items:center;padding-left:6px">Check the fees first</a></div>
+</div></div></section>
+</main>
+
+<footer class="ftr"><div class="wrap">
+  <div class="ftr__g">
+    <div><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><circle cx="14" cy="14" r="11.5" stroke="currentColor" stroke-width="3"/><circle cx="21.5" cy="21.5" r="8" fill="currentColor" stroke="#F5F5F5" stroke-width="2.5"/></svg><span>Noria</span></a><p class="ftr__b">A multi-currency account for people who invoice abroad. Fictional company, built as a design and front-end demo.</p></div>
+    <div><h4>Product</h4><ul><li><a href="product.html">Overview</a></li><li><a href="accounts.html">Accounts</a></li><li><a href="get-paid.html">Invoices</a></li><li><a href="pay-out.html">Payouts</a></li><li><a href="teams.html">Team cards</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="pricing.html">Pricing</a></li><li><a href="security.html">Security</a></li><li><a href="faq.html">FAQ</a></li><li><a href="about.html">About and contact</a></li></ul></div>
+    <div><h4>Get started</h4><ul><li><a href="signup.html">Join the waitlist</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
+  </div>
+  <div class="ftr__demo"><p>Contact: hello@noria.example (example address)</p><p><strong>Demo project. The company is fictional. Not a financial service.</strong></p><p>Rates, fees and reviews on this site are examples. Nothing here is an offer, and no money can be moved.</p></div>
+</div></footer>
+<script src="assets/data.js?v=mxm0tvb6"></script>
+<script src="assets/vendor/gsap.min.js?v=mxm0tvb6" defer></script>
+<script src="assets/site.js?v=mxm0tvb6" defer></script>
+</body>
+</html>

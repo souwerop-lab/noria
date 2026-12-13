@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Join the waitlist | Noria</title>
+<link rel="canonical" href="https://souwerop-lab.github.io/noria/signup.html">
+<!--seo-->
+<meta name="description" content="Join the Noria waitlist in three steps: account type, currencies and volume, then confirm.">
+<!--/seo-->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+<script>document.documentElement.style.setProperty("--vh",(innerHeight/100)+"px")</script>
+<link rel="stylesheet" href="assets/site.css?v=mxm0tvb6">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr"><div class="hdr__in">
+  <a class="logo" href="index.html" aria-label="Noria, home"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><circle cx="14" cy="14" r="11.5" stroke="currentColor" stroke-width="3"/><circle cx="21.5" cy="21.5" r="8" fill="currentColor" stroke="#F5F5F5" stroke-width="2.5"/></svg><span>Noria</span></a>
+  <nav class="nav" aria-label="Main"><a href="product.html">Product</a><a href="pricing.html">Pricing</a><a href="security.html">Security</a><a href="faq.html">FAQ</a><a href="about.html">About</a></nav>
+  <a class="btn btn--sm hdr__cta" href="signup.html">Join the waitlist</a>
+  <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu"><div class="sheet__bg" data-close></div><div class="sheet__panel">
+  <div class="sheet__top"><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><circle cx="14" cy="14" r="11.5" stroke="currentColor" stroke-width="3"/><circle cx="21.5" cy="21.5" r="8" fill="currentColor" stroke="#F5F5F5" stroke-width="2.5"/></svg><span>Noria</span></a><button class="burger" type="button" aria-label="Close menu" data-close><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <a class="sheet__l" href="product.html">Product</a><a class="sheet__l" href="pricing.html">Pricing</a><a class="sheet__l" href="security.html">Security</a><a class="sheet__l" href="faq.html">FAQ</a><a class="sheet__l" href="about.html">About</a>
+  <a class="sheet__l" href="get-paid.html">Invoices</a><a class="sheet__l" href="pay-out.html">Payouts</a>
+  <a class="btn " href="signup.html">Join the waitlist<span class="btn__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+</div></div>
+<main id="main" class="page"><div class="wrap">
+<section class="phead">
+  <p class="crumbs"><a href="index.html">Home</a> / Waitlist</p>
+  <h1 class="h1">Join the waitlist.</h1>
+  <p class="lead">Three short steps. This is a demo: the form runs in your browser and nothing is sent or stored.</p>
+</section>
+
+<section class="sec--tight"><div class="sgrid"><div class="sgrid__form">
+<form class="form" data-wait novalidate>
+  <ol class="pager" aria-label="Progress"><li class="on"></li><li></li><li></li></ol>
+  <p class="eyebrow" data-stepl aria-live="polite">Step 1 of 3</p>
+
+  <div class="fstep" data-s="1">
+    <fieldset><legend class="h2" style="font-size:1.8rem;margin-bottom:14px">How will you use Noria?</legend>
+      <div class="opts opts--3" role="radiogroup" aria-describedby="w-type-e">
+        <label class="opt"><input type="radio" name="type" value="Freelancer"><span>Freelancer</span></label>
+        <label class="opt"><input type="radio" name="type" value="Small team"><span>Small team</span></label>
+        <label class="opt"><input type="radio" name="type" value="Business"><span>Business</span></label>
+      </div><span class="err" id="w-type-e" role="alert"></span>
+    </fieldset>
+    <div class="fld" style="margin-top:18px"><label for="w-email">Work email</label><input id="w-email" name="email" type="email" inputmode="email" autocomplete="email" aria-describedby="w-email-e"><span class="err" id="w-email-e" role="alert"></span></div>
+  </div>
+
+  <div class="fstep" data-s="2" hidden>
+    <fieldset><legend class="h2" style="font-size:1.8rem;margin-bottom:14px">Which currencies do you need?</legend>
+      <div class="opts opts--3" aria-describedby="w-cur-e">
+        <label class="opt"><input type="checkbox" name="cur" value="USD"><span>USD</span></label>
+        <label class="opt"><input type="checkbox" name="cur" value="EUR"><span>EUR</span></label>
+        <label class="opt"><input type="checkbox" name="cur" value="GBP"><span>GBP</span></label>
+      </div><span class="err" id="w-cur-e" role="alert"></span>
+    </fieldset>
+    <div class="fld" style="margin-top:18px"><label for="w-vol">Money you move in a month</label><select id="w-vol" name="vol" aria-describedby="w-vol-e"><option value="">Choose one</option><option>Under $2,000</option><option>$2,000 to $10,000</option><option>$10,000 to $50,000</option><option>Over $50,000</option></select><span class="err" id="w-vol-e" role="alert"></span></div>
+  </div>
+
+  <div class="fstep" data-s="3" hidden>
+    <h2 class="h2" style="font-size:1.8rem;margin-bottom:14px">Check and confirm.</h2>
+    <dl class="review" data-review></dl>
+    <label class="check" style="margin-top:20px"><input type="checkbox" name="agree" aria-describedby="w-agree-e"><span>I agree to the <a href="terms.html" style="color:var(--link)">terms</a> and the <a href="privacy.html" style="color:var(--link)">privacy policy</a>. I understand this is a demo and nothing is stored.</span></label><span class="err" id="w-agree-e" role="alert"></span>
+  </div>
+
+  <div class="actions" style="margin-top:24px" data-actions>
+    <button class="btn btn--line" type="button" data-back hidden>Back</button>
+    <button class="btn btn--sm" type="submit" data-next>Continue</button>
+  </div>
+
+  <div class="done" data-done hidden role="status" tabindex="-1">
+    <h2>You are on the list.</h2>
+    <p data-doneinfo></p>
+    <p class="note">Demo: no email was sent and nothing was saved. Reload the page to start again.</p>
+    <div class="actions"><a class="btn btn--line" href="index.html">Back to home</a> <button class="btn btn--line" type="button" data-edit>Change my answers</button></div>
+  </div>
+</form>
+</div>
+<aside class="sside" aria-label="What happens next">
+  <img src="assets/img/mode-team.webp" alt="" width="1344" height="756" loading="lazy">
+  <div class="sside__body">
+    <h2>What joining means</h2>
+    <ul>
+      <li><strong>No payment details.</strong> The form asks for a work email, your currencies and a monthly volume range.</li>
+      <li><strong>Waitlist only.</strong> In a real launch, places would open in batches and you would get one email.</li>
+      <li><strong>Fees stay visible.</strong> The <a href="pricing.html">pricing page</a> shows every fee before you sign up.</li>
+    </ul>
+    <p class="note">Demo project. Nothing is sent or stored.</p>
+  </div>
+</aside>
+</div></section>
+</div>
+</main>
+
+<footer class="ftr"><div class="wrap">
+  <div class="ftr__g">
+    <div><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><circle cx="14" cy="14" r="11.5" stroke="currentColor" stroke-width="3"/><circle cx="21.5" cy="21.5" r="8" fill="currentColor" stroke="#F5F5F5" stroke-width="2.5"/></svg><span>Noria</span></a><p class="ftr__b">A multi-currency account for people who invoice abroad. Fictional company, built as a design and front-end demo.</p></div>
+    <div><h4>Product</h4><ul><li><a href="product.html">Overview</a></li><li><a href="accounts.html">Accounts</a></li><li><a href="get-paid.html">Invoices</a></li><li><a href="pay-out.html">Payouts</a></li><li><a href="teams.html">Team cards</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="pricing.html">Pricing</a></li><li><a href="security.html">Security</a></li><li><a href="faq.html">FAQ</a></li><li><a href="about.html">About and contact</a></li></ul></div>
+    <div><h4>Get started</h4><ul><li><a href="signup.html">Join the waitlist</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
+  </div>
+  <div class="ftr__demo"><p>Contact: hello@noria.example (example address)</p><p><strong>Demo project. The company is fictional. Not a financial service.</strong></p><p>Rates, fees and reviews on this site are examples. Nothing here is an offer, and no money can be moved.</p></div>
+</div></footer>
+<script src="assets/data.js?v=mxm0tvb6"></script>
+<script src="assets/site.js?v=mxm0tvb6" defer></script>
+</body>
+</html>
